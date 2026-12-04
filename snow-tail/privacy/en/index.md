@@ -10,7 +10,7 @@ sitemap: true
 
 Hevin Mun (문해빈) ("we") operates the mobile game Snow Tail (the "Game"). This policy explains what data the Game processes and how you can control it. If this English version and the Korean version differ, the Korean version applies.
 
-Effective date: 2026-11-17
+Effective date: 2026-12-11 (previous version: 2026-11-17 — see the change history in section 10)
 
 ## 1. Data we process and why
 
@@ -23,10 +23,12 @@ The Game has no account sign-up. We do not ask for your name, phone number, or e
 | Advertising ID (AAID/IDFA, if permitted), IP address, device information (model, OS, language), ad view and click data | When ads load or show | Serving ads, fraud prevention |
 | Consent status | When you choose on the consent screen | Serving ads that match your choice |
 | Purchase transaction ID, product ID | When you buy "Remove Ads" | Verifying and restoring the purchase |
+| Usage statistics: game progress (mode, score, snowmen, play time, distance, end reason, continues), results of continue offers, rewarded ads and purchases, whether you used the leaderboard and sharing, plus the anonymous user ID, session ID, platform, device information (model, OS) and session start/end times that the analytics tool adds automatically | While you play (only when "Send Usage Stats" is on and, in regions that require consent, only if you consented) | Analyzing how the Game is used to improve it |
 
 - Registered records (name, score, play statistics, snowman layout) are **public to all players on the leaderboard.** Do not use a name that identifies you.
 - Google Play and the App Store process payments. We never receive your card or other payment details.
 - Your best score, last used name, and on-device record list stay on your device. They are not sent to us.
+- Usage statistics never include text you type, such as record names. They contain only numbers and fixed values, and do not use your advertising ID (AAID/IDFA).
 
 ## 2. Retention
 
@@ -36,6 +38,7 @@ The Game has no account sign-up. We do not ask for your name, phone number, or e
 | Leaderboard records | While the record is in the top 100 of its leaderboard. Past "Today's Mountain" leaderboards are kept until the service ends. Deleted immediately when you delete them |
 | Snowman layout | Deleted as soon as its record drops off the leaderboard |
 | Advertising data | As set by each ad provider's policy |
+| Usage statistics | As set by Unity's retention policy. Unity deletes them when you request deletion |
 
 When the retention period ends or we receive a deletion request, we delete the data without delay and in a way that cannot be recovered.
 
@@ -43,7 +46,7 @@ When the retention period ends or we receive a deletion request, we delete the d
 
 | Provider | Role | Policy |
 |---|---|---|
-| Unity Technologies (Unity Gaming Services) | Anonymous sign-in, leaderboard storage and processing | [Link](https://unity.com/legal/privacy-policy) |
+| Unity Technologies (Unity Gaming Services) | Anonymous sign-in, leaderboard storage and processing, usage analytics | [Link](https://unity.com/legal/privacy-policy) |
 | Unity Technologies (Unity LevelPlay, Unity Ads) | Advertising | [Link](https://unity.com/legal/game-player-and-app-user-privacy-policy) |
 | Google LLC (AdMob, User Messaging Platform) | Advertising, consent management | [Link](https://policies.google.com/privacy) |
 
@@ -62,6 +65,13 @@ Ad providers may use your advertising ID to show ads based on your interests.
 - In regions that require consent, use "Settings" (설정) on the Game's title screen to change your ad consent.
 
 If you opt out, you still see ads, but they are not based on your interests.
+
+## 5-1. Turning off and deleting usage statistics
+
+- **Turn off**: In "Settings" on the Game's title screen, turn off "Send Usage Stats". The Game stops sending usage statistics.
+- **Delete**: On the same screen, tap "Delete Usage Stats". A request to delete the usage statistics sent from this device is sent to Unity. If you are offline, it is sent the next time you connect.
+- In regions that require consent (such as Europe), the Game sends usage statistics only if you consented to both "Store and/or access information on a device" and "Measure content performance" on the ad consent screen.
+- Turning off usage statistics does not limit any feature of the Game.
 
 ## 6. Your rights
 
@@ -99,3 +109,8 @@ The Game is not directed at children under 14 (or the minimum age in your countr
 ## 10. Changes
 
 We announce changes on this page 7 days before they take effect, and 30 days before for changes that significantly affect your rights.
+
+**Change history**
+
+- 2026-12-11: Added usage statistics (Unity Gaming Services Analytics) and how to turn them off and delete them (section 5-1).
+- 2026-11-17: First version.
