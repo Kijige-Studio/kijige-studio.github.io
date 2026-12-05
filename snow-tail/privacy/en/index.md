@@ -10,7 +10,7 @@ sitemap: true
 
 Hevin Mun (문해빈) ("we") operates the mobile game Snow Tail (the "Game"). This policy explains what data the Game processes and how you can control it. If this English version and the Korean version differ, the Korean version applies.
 
-Effective date: 2026-12-11 (previous version: 2026-11-17 — see the change history in section 10)
+Effective date: 2026-12-05 (previous version: 2026-11-17 — see the change history in section 10)
 
 ## 1. Data we process and why
 
@@ -112,5 +112,5 @@ We announce changes on this page 7 days before they take effect, and 30 days bef
 
 **Change history**
 
-- 2026-12-11: Added usage statistics (Unity Gaming Services Analytics) and how to turn them off and delete them (section 5-1).
+- 2026-12-05: Added usage statistics (Unity Gaming Services Analytics) and how to turn them off and delete them (section 5-1). This revision was made before the Game's public release, so it takes effect immediately without a notice period. Usage statistics are collected only by versions released after this revision takes effect.
 - 2026-11-17: First version.
