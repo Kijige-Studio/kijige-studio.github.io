@@ -3,6 +3,9 @@ layout: snowtail
 lang: ko
 title: Snow Tail
 permalink: /snow-tail/
+og_title: "Snow Tail: Roll & Match"
+description: 탭 한 번으로 눈밭을 질주하고, 같은 색 눈덩이 3개를 모아 눈사람을 만드세요! Google Play·App Store 무료.
+og_image: /snow-tail/og-image.png
 sitemap: true
 ---
 
