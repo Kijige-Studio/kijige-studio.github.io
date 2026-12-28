@@ -6,6 +6,7 @@
 
 - Snow Tail 원본은 `Snow-Tail/site`에 있다. 그곳에서 고친 뒤, 이 저장소의 같은 경로로 복사한다.
 - 10p 페이지와 Kurtain 페이지는 원래 `hevinxx/10p-link`, `hevinxx/kurtain-site`에서 옮겼다.
+- Marginary 페이지 문구의 원본은 `hevinxx/marginary` 저장소의 `docs/store/`에 있다. 그곳에서 먼저 고친 뒤, 이 저장소로 복사한다.
 
 ## 주의 사항
 

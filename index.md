@@ -25,4 +25,8 @@ A one-person studio making small apps for everyday life.
     <a href="/kurtain/">Kurtain</a><br>
     <span class="sub"><a href="/kurtain/privacy/">Privacy</a> · <a href="/kurtain/ko/privacy/">개인정보처리방침</a></span>
   </li>
+  <li>
+    <a href="/marginary/">Marginary</a><br>
+    <span class="sub"><a href="/marginary/privacy/">개인정보처리방침</a> · <a href="/marginary/privacy/en/">Privacy</a></span>
+  </li>
 </ul>
