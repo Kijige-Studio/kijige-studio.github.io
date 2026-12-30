@@ -5,6 +5,7 @@
   bare    true면 화면과 앱 안의 이동 링크를 뺀다.
   og_icon 공유 미리보기와 탭에 쓰는 앱 아이콘.
   head    <head>에 넣을 HTML. 스토어 이동 스크립트에 쓴다.
+  snowtail 레이아웃의 페이지는 본문의 <script>를 <head>로 옮긴다. 다른 페이지의 본문 스크립트는 그대로 둔다.
 {% endcomment -%}
 {%- assign lang = page.lang | default: 'ko' -%}
 {%- assign t = site.data.home[lang] -%}
@@ -26,9 +27,13 @@
 {%- comment %} 본문 첫 줄의 언어 링크는 위쪽 이동 줄에 이미 있으므로 뺀다. {% endcomment -%}
 {%- capture switch %}<p><a href="{{ other }}">{{ t.other.label }}</a></p>{% endcapture -%}
 {%- assign body = content | replace_first: switch, '' -%}
-{%- comment %} 본문의 스크립트를 <head>의 CSS 앞으로 옮긴다. 본문에 두면 글꼴 CSS를 기다린 뒤 스토어로 이동한다. {% endcomment -%}
+{%- comment %}
+  Snow Tail의 스토어 이동 스크립트를 <head>의 CSS 앞으로 옮긴다. 본문에 두면 글꼴 CSS를 기다린 뒤 이동한다.
+  Snow Tail 마크다운은 원본이 다른 저장소에 있어서 head 필드로 옮기지 않는다.
+  다른 페이지의 본문 스크립트는 본문 요소를 고칠 수 있으므로 옮기지 않는다.
+{% endcomment -%}
 {%- assign script = '' -%}
-{%- if body contains '<script>' -%}
+{%- if page.layout == 'snowtail' and body contains '<script>' -%}
   {%- assign rest = body | split: '<script>' | last | split: '</script>' | first -%}
   {%- capture script %}<script>{{ rest }}</script>{% endcapture -%}
   {%- assign body = body | replace_first: script, '' -%}
