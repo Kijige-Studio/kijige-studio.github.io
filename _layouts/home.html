@@ -1,18 +1,25 @@
+{%- assign t = site.data.home.ko -%}
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: 'ko' }}">
+<html lang="ko">
   <head>
     <meta charset="UTF-8">
     <meta name="google-site-verification" content="MjXUS5BIQjXTTY1Mg54KPnG9f4RLPDRrUrgFyQNuYfQ" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.title | default: site.title }}</title>
+    <title>{{ page.title }}</title>
     <meta name="robots" content="index, follow">
-    <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@500;800&amp;display=swap">
+    <link rel="stylesheet" href="/assets/base.css">
+    <link rel="stylesheet" href="/assets/page.css">
   </head>
-  <body>
-    <div class="container">
-      <main>
-        {{ content }}
-      </main>
+  <body class="intro studio">
+    <header class="label" style="--n:3.5">
+      {% include labels/matches.svg id="studio" head="#1b1c3a" %}
+      <h1><span class="name">404</span></h1>
+      <p class="strike"><span>{{ t.studio }}</span><span lang="en">{{ site.data.home.en.studio }}</span></p>
+    </header>
+    <div class="tray">
+      <main><div class="text lead">{{ content }}</div></main>
       {% include business.html %}
     </div>
   </body>

@@ -1,10 +1,13 @@
-# 홈의 언어별 문구. 앱 문구는 _data/apps.yml에 있다.
+# 레이아웃의 언어별 문구. 앱 문구는 _data/apps.yml에 있다.
 ko:
   studio: 기지개스튜디오
   title: 기지개스튜디오 · Kijige Studio
   count: 작은 앱 %개
   about: 일상에 필요한 작은 앱을 만드는 1인 스튜디오입니다.
   contact: 문의
+  get: "%에서 받기"
+  shots: 앱 화면
+  toc: 목차
   other: { label: English, url: /en/, lang: en }
 en:
   studio: Kijige Studio
@@ -12,4 +15,7 @@ en:
   count: "% small apps"
   about: A one-person studio making small apps for everyday life.
   contact: Contact
+  get: Get it on %
+  shots: App screens
+  toc: Contents
   other: { label: 한국어, url: /, lang: ko }
