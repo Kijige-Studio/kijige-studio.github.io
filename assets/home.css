@@ -235,5 +235,7 @@ summary:hover .notch { scale: 1.1; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after, ::details-content { transition: none !important; }
+  *, *::before, *::after { transition: none !important; }
+  /* 이 선택자를 모르는 브라우저가 위 규칙까지 버리지 않게 따로 둔다. */
+  ::details-content { transition: none !important; }
 }
