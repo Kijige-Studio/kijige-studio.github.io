@@ -1,0 +1,9 @@
+<svg class="art" viewBox="0 0 390 210" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+  <path d="M26 8h212v152H26z" fill="#2f6fd6"/>
+  <path d="M26 118l58-52 46 40 34-28 74 62v20H26z" fill="#7fd0c0"/><circle cx="196" cy="44" r="17" fill="#f8c51c"/>
+  <path d="M106 48l58 34-58 34z" fill="#fff"/>
+  <path d="M26 178h212" stroke="#fff" stroke-width="8"/><path d="M26 178h112" stroke="#e8472f" stroke-width="8"/>
+  <g fill="#e8472f"><circle cx="138" cy="178" r="12"/></g>
+  <path d="M262 14h102M262 32h66M262 128h102M262 146h50M262 178h84" stroke="#fff" stroke-width="9"/>
+  <path d="M252 54h122v56H252z" fill="#f8c51c"/><path d="M264 72h98M264 92h62" stroke="#1b1c3a" stroke-width="9"/>
+</svg>

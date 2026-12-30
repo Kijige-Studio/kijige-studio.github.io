@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-30T06:41:08Z",
+  "title": "Design System: 기지개스튜디오 (Kijige Studio)",
+  "extensions": {
+    "colorMeta": {
+      "vermilion": {
+        "role": "primary",
+        "displayName": "주홍",
+        "canonical": "#d3301c",
+        "tonalRamp": [
+          "oklch(15% 0.081 31)",
+          "oklch(27% 0.131 31)",
+          "oklch(38% 0.171 31)",
+          "oklch(50% 0.202 31)",
+          "oklch(61% 0.202 31)",
+          "oklch(73% 0.161 31)",
+          "oklch(84% 0.101 31)",
+          "oklch(95% 0.040 31)"
+        ]
+      },
+      "blue": {
+        "role": "secondary",
+        "displayName": "파랑",
+        "canonical": "#2a67cc",
+        "tonalRamp": [
+          "oklch(15% 0.068 260)",
+          "oklch(27% 0.110 260)",
+          "oklch(38% 0.144 260)",
+          "oklch(50% 0.169 260)",
+          "oklch(61% 0.169 260)",
+          "oklch(73% 0.135 260)",
+          "oklch(84% 0.085 260)",
+          "oklch(95% 0.034 260)"
+        ]
+      },
+      "yellow": {
+        "role": "secondary",
+        "displayName": "노랑",
+        "canonical": "#f8c51c",
+        "tonalRamp": [
+          "oklch(15% 0.067 89)",
+          "oklch(27% 0.109 89)",
+          "oklch(38% 0.143 89)",
+          "oklch(50% 0.168 89)",
+          "oklch(61% 0.168 89)",
+          "oklch(73% 0.134 89)",
+          "oklch(84% 0.084 89)",
+          "oklch(95% 0.034 89)"
+        ]
+      },
+      "green": {
+        "role": "secondary",
+        "displayName": "초록",
+        "canonical": "#0d7a5f",
+        "tonalRamp": [
+          "oklch(15% 0.040 170)",
+          "oklch(27% 0.065 170)",
+          "oklch(38% 0.084 170)",
+          "oklch(50% 0.099 170)",
+          "oklch(61% 0.099 170)",
+          "oklch(73% 0.079 170)",
+          "oklch(84% 0.050 170)",
+          "oklch(95% 0.020 170)"
+        ]
+      },
+      "navy": {
+        "role": "secondary",
+        "displayName": "남색",
+        "canonical": "#1b1c3a",
+        "tonalRamp": [
+          "oklch(15% 0.023 280)",
+          "oklch(27% 0.037 280)",
+          "oklch(38% 0.048 280)",
+          "oklch(50% 0.056 280)",
+          "oklch(61% 0.056 280)",
+          "oklch(73% 0.045 280)",
+          "oklch(84% 0.028 280)",
+          "oklch(95% 0.011 280)"
+        ]
+      },
+      "mint": {
+        "role": "secondary",
+        "displayName": "민트",
+        "canonical": "#7fd0c0",
+        "tonalRamp": [
+          "oklch(15% 0.033 180)",
+          "oklch(27% 0.054 180)",
+          "oklch(38% 0.071 180)",
+          "oklch(50% 0.083 180)",
+          "oklch(61% 0.083 180)",
+          "oklch(73% 0.067 180)",
+          "oklch(84% 0.042 180)",
+          "oklch(95% 0.017 180)"
+        ]
+      },
+      "orange": {
+        "role": "secondary",
+        "displayName": "주황",
+        "canonical": "#f08a24",
+        "tonalRamp": [
+          "oklch(15% 0.065 59)",
+          "oklch(27% 0.105 59)",
+          "oklch(38% 0.137 59)",
+          "oklch(50% 0.162 59)",
+          "oklch(61% 0.162 59)",
+          "oklch(73% 0.129 59)",
+          "oklch(84% 0.081 59)",
+          "oklch(95% 0.032 59)"
+        ]
+      },
+      "striker": {
+        "role": "neutral",
+        "displayName": "마찰면 갈색",
+        "canonical": "#4a2418",
+        "tonalRamp": [
+          "oklch(15% 0.025 38)",
+          "oklch(27% 0.040 38)",
+          "oklch(38% 0.052 38)",
+          "oklch(50% 0.061 38)",
+          "oklch(61% 0.061 38)",
+          "oklch(73% 0.049 38)",
+          "oklch(84% 0.031 38)",
+          "oklch(95% 0.012 38)"
+        ]
+      },
+      "striker-grit": {
+        "role": "neutral",
+        "displayName": "마찰면 알갱이",
+        "canonical": "#5a3123",
+        "tonalRamp": [
+          "oklch(15% 0.026 40)",
+          "oklch(27% 0.042 40)",
+          "oklch(38% 0.055 40)",
+          "oklch(50% 0.064 40)",
+          "oklch(61% 0.064 40)",
+          "oklch(73% 0.051 40)",
+          "oklch(84% 0.032 40)",
+          "oklch(95% 0.013 40)"
+        ]
+      },
+      "tray": {
+        "role": "neutral",
+        "displayName": "속갑 흰색",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(27% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(50% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(73% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "art-red": {
+        "role": "tertiary",
+        "displayName": "그림 빨강",
+        "canonical": "#e8472f",
+        "tonalRamp": [
+          "oklch(15% 0.081 31)",
+          "oklch(27% 0.131 31)",
+          "oklch(38% 0.171 31)",
+          "oklch(50% 0.201 31)",
+          "oklch(61% 0.201 31)",
+          "oklch(73% 0.161 31)",
+          "oklch(84% 0.101 31)",
+          "oklch(95% 0.040 31)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "studio": {
+        "displayName": "Studio",
+        "purpose": "스튜디오 이름"
+      },
+      "app-name": {
+        "displayName": "App name",
+        "purpose": "앱 이름. 라벨 폭에 맞춘다"
+      },
+      "about": {
+        "displayName": "About",
+        "purpose": "닫는 라벨의 스튜디오 소개"
+      },
+      "line": {
+        "displayName": "Line",
+        "purpose": "앱이 하는 일 한 줄"
+      },
+      "link-primary": {
+        "displayName": "Link primary",
+        "purpose": "속갑의 첫 링크"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "속갑 설명"
+      },
+      "strike-label": {
+        "displayName": "Strike label",
+        "purpose": "마찰면의 종류와 플랫폼"
+      },
+      "notice": {
+        "displayName": "Notice",
+        "purpose": "제휴 고지와 사업자 정보"
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "slide",
+        "value": "620ms cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "겉갑이 밀리는 동작과 엄지 홈의 반응. prefers-reduced-motion에서는 끈다."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "max-width: 859px"
+      },
+      {
+        "name": "wide",
+        "value": "min-width: 860px"
+      },
+      {
+        "name": "wide-two-rows",
+        "value": "min-width: 1200px"
+      },
+      {
+        "name": "wide-short",
+        "value": "min-width: 860px and max-height: 830px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "앱 라벨",
+      "kind": "card",
+      "refersTo": "label-yellow",
+      "description": "m 크기의 성냥갑. 누르면 겉갑이 밀리고 속갑이 드러난다. 그림은 공용 성냥개비다.",
+      "html": "<details class=\"ds-box\"><summary><span class=\"ds-notch\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 9l7 7 7-7\"/></svg></span><h2>10p</h2><span class=\"ds-line\">오늘 읽은 만큼 기록해 보세요</span><svg class=\"ds-art\" viewBox=\"0 0 330 170\" preserveAspectRatio=\"xMidYMax meet\" aria-hidden=\"true\"><defs><pattern id=\"ds-match\" width=\"66\" height=\"210\" patternUnits=\"userSpaceOnUse\"><path d=\"M23 40h20v150H23z\" fill=\"#ffe9b0\"/><path d=\"M37 40h6v150h-6z\" fill=\"#e3b866\"/><path d=\"M33 2c12 10 16 20 16 30a16 18 0 0 1-32 0C17 22 21 12 33 2z\" fill=\"#d3301c\"/></pattern></defs><path d=\"M-990 0H1320V190H-990z\" fill=\"url(#ds-match)\"/></svg><span class=\"ds-strike\"><span>독서 기록</span><span>Android · iOS</span></span></summary><div class=\"ds-tray\"><p>많이 읽지 않아도 괜찮아요. 조금씩, 매일 이어 가는 독서 기록입니다.</p><a href=\"/10p/?stay\">소개 보기</a></div></details>",
+      "css": ".ds-box { position: relative; overflow: hidden; width: 336px; height: 450px; background: var(--tray, #fff); font-family: \"Gothic A1\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", sans-serif; }\n.ds-box summary { position: relative; z-index: 1; display: flex; flex-direction: column; overflow: hidden; height: 450px; list-style: none; cursor: pointer; background: var(--yellow, #f8c51c); color: var(--navy, #1b1c3a); transition: transform 620ms cubic-bezier(.16, 1, .3, 1); }\n.ds-box summary::-webkit-details-marker { display: none; }\n.ds-box summary:focus-visible { outline: 4px solid currentColor; outline-offset: -10px; }\n.ds-box[open] > summary { transform: translateY(52%); }\n.ds-box h2 { flex: none; margin: 30px 26px 0; font: 400 80px/1.05 \"Gasoek One\", \"Gothic A1\", sans-serif; }\n.ds-line { flex: none; margin: 16px 26px 0; font-weight: 800; font-size: 19px; line-height: 1.4; }\n.ds-art { flex: 1 1 0; width: 100%; min-height: 0; max-height: 56%; margin-top: auto; padding-top: 10px; overflow: visible; box-sizing: border-box; }\n.ds-strike { position: relative; flex: none; display: flex; align-items: center; justify-content: space-between; gap: 16px; box-sizing: border-box; height: 56px; padding: 0 24px; white-space: nowrap; color: #fff; font: 800 16px/1.6 \"Gothic A1\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", sans-serif; background: radial-gradient(var(--striker-grit, #5a3123) 1.5px, transparent 1.6px) 0 0 / 6px 6px, var(--striker, #4a2418); }\n.ds-notch { position: absolute; z-index: 1; top: -34px; right: 24px; width: 68px; height: 68px; border-radius: 50%; background: var(--tray, #fff); color: var(--navy, #1b1c3a); transition: scale 620ms cubic-bezier(.16, 1, .3, 1); } .ds-notch svg { position: absolute; left: 22px; top: 37px; width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; transition: rotate 620ms cubic-bezier(.16, 1, .3, 1); }\n.ds-box summary:hover .ds-notch { scale: 1.1; }\n.ds-box[open] .ds-notch svg { rotate: 180deg; }\n.ds-tray { position: absolute; inset: 0 0 auto; box-sizing: border-box; height: 52%; overflow: auto; padding: 24px 26px; color: var(--navy, #1b1c3a); font-size: 16px; line-height: 1.55; }\n.ds-tray p { margin: 0; }\n.ds-tray a { display: inline-block; margin-top: 10px; font-weight: 800; font-size: 20px; }\n.ds-tray a { color: inherit; text-underline-offset: .28em; text-decoration-thickness: 2px; } .ds-tray a:hover { text-decoration-thickness: 4px; } .ds-tray a:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; } @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }"
+    },
+    {
+      "name": "라벨 색",
+      "kind": "custom",
+      "refersTo": "label-blue",
+      "description": "앱 라벨 색 6개와 각 색에 정해진 글자 색.",
+      "html": "<div class=\"ds-labels\"><span class=\"ds-blue\">blue</span><span class=\"ds-yellow\">yellow</span><span class=\"ds-green\">green</span><span class=\"ds-navy\">navy</span><span class=\"ds-mint\">mint</span><span class=\"ds-orange\">orange</span></div>",
+      "css": ".ds-labels { display: grid; grid-template-columns: repeat(3, 1fr); font: 400 28px/1.05 \"Gasoek One\", \"Gothic A1\", sans-serif; } .ds-labels span { padding: 30px 26px; } .ds-blue { background: var(--blue, #2a67cc); color: #fff; } .ds-yellow { background: var(--yellow, #f8c51c); color: #1b1c3a; } .ds-green { background: var(--green, #0d7a5f); color: #fff; } .ds-navy { background: var(--navy, #1b1c3a); color: #fff; } .ds-mint { background: var(--mint, #7fd0c0); color: #1b1c3a; } .ds-orange { background: var(--orange, #f08a24); color: #1b1c3a; }"
+    },
+    {
+      "name": "마찰면",
+      "kind": "custom",
+      "refersTo": "strike",
+      "description": "모든 라벨의 바닥에 있는 갈색 띠. 종류와 플랫폼을 적는다.",
+      "html": "<div class=\"ds-strike\"><span>퍼즐 액션 게임</span><span>Android · iOS</span></div>",
+      "css": ".ds-strike { display: flex; align-items: center; justify-content: space-between; gap: 16px; box-sizing: border-box; height: 56px; padding: 0 24px; white-space: nowrap; color: #fff; font: 800 16px/1.6 \"Gothic A1\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", sans-serif; background: radial-gradient(var(--striker-grit, #5a3123) 1.5px, transparent 1.6px) 0 0 / 6px 6px, var(--striker, #4a2418); }"
+    },
+    {
+      "name": "마찰면 메뉴",
+      "kind": "nav",
+      "refersTo": "strike",
+      "description": "스튜디오 라벨의 문의 링크와 언어 링크.",
+      "html": "<nav class=\"ds-strike-nav\"><a class=\"ds-nav-link\" href=\"#\">문의</a><a class=\"ds-nav-link\" href=\"/en/\" lang=\"en\">English</a></nav>",
+      "css": ".ds-strike-nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; box-sizing: border-box; height: 56px; padding: 0 24px; white-space: nowrap; color: #fff; font: 800 16px/1.6 \"Gothic A1\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", sans-serif; background: radial-gradient(var(--striker-grit, #5a3123) 1.5px, transparent 1.6px) 0 0 / 6px 6px, var(--striker, #4a2418); } .ds-nav-link { color: inherit; text-underline-offset: .28em; text-decoration-thickness: 2px; } .ds-nav-link:hover { text-decoration-thickness: 4px; } .ds-nav-link:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }"
+    },
+    {
+      "name": "속갑",
+      "kind": "card",
+      "refersTo": "tray",
+      "description": "흰 바탕의 설명과 링크 목록. 첫 링크가 대표 링크다.",
+      "html": "<div class=\"ds-tray\"><p>눈덩이가 산을 굴러 내려가며 같은 색 눈덩이 3개를 모아 눈사람을 만드는 게임입니다.</p><ul><li><a class=\"ds-link\" href=\"/snow-tail/?stay\">소개 보기</a></li><li><a class=\"ds-link\" href=\"/snow-tail/support/\">고객지원</a></li><li><a class=\"ds-link\" href=\"/snow-tail/privacy/\">개인정보처리방침</a></li></ul></div>",
+      "css": ".ds-tray { padding: 28px 26px; background: var(--tray, #fff); color: var(--navy, #1b1c3a); font: 500 17px/1.6 \"Gothic A1\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", sans-serif; word-break: keep-all; } .ds-tray p { max-width: 34em; margin: 0; } .ds-tray ul { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 14px 0 0; padding: 0; list-style: none; font-size: 16px; } .ds-tray li:first-child { flex: 1 0 100%; font-weight: 800; font-size: 20px; } .ds-link { display: inline-block; padding: 4px 0; } .ds-link { color: inherit; text-underline-offset: .28em; text-decoration-thickness: 2px; } .ds-link:hover { text-decoration-thickness: 4px; } .ds-link:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }"
+    },
+    {
+      "name": "엄지 홈",
+      "kind": "custom",
+      "refersTo": "notch",
+      "description": "겉갑이 파인 자리로 보이는 흰 원. 열 수 있다는 표시다. hover에서 커진다.",
+      "html": "<div class=\"ds-notch-ground\"><span class=\"ds-notch\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 9l7 7 7-7\"/></svg></span></div>",
+      "css": ".ds-notch-ground { position: relative; overflow: hidden; width: 160px; height: 80px; background: var(--green, #0d7a5f); } .ds-notch { position: absolute; z-index: 1; top: -34px; right: 24px; width: 68px; height: 68px; border-radius: 50%; background: var(--tray, #fff); color: var(--navy, #1b1c3a); transition: scale 620ms cubic-bezier(.16, 1, .3, 1); } .ds-notch svg { position: absolute; left: 22px; top: 37px; width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; transition: rotate 620ms cubic-bezier(.16, 1, .3, 1); } .ds-notch-ground:hover .ds-notch { scale: 1.1; } @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }"
+    },
+    {
+      "name": "스튜디오 라벨",
+      "kind": "custom",
+      "refersTo": "studio-label",
+      "description": "주홍 바탕에 세로로 쓴 스튜디오 이름과 앱 개수. 넓은 화면에서 고정된다.",
+      "html": "<div class=\"ds-studio\"><strong>기지개스튜디오</strong><span>작은 앱 4개</span></div>",
+      "css": ".ds-studio { display: flex; flex-direction: column; box-sizing: border-box; width: 200px; background: var(--vermilion, #d3301c); color: #fff; font: 800 18px/1.6 \"Gothic A1\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", sans-serif; } .ds-studio strong { width: 1em; margin: 0 auto; padding-top: .2em; font: 400 64px/1.06 \"Gasoek One\", \"Gothic A1\", sans-serif; word-break: break-all; } .ds-studio span { padding: 24px 24px 14px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "다방 성냥갑 라벨",
+    "overview": "앱 하나가 성냥갑 하나다. 앱은 작고 쓰임이 하나인 물건으로 보인다. 방문자는 겉갑을 밀어 속갑을 열고, 설명을 읽고, 소개 페이지로 간다.\n\n화면은 원색 라벨로 가득 찬다. 라벨 사이에는 틈이 없다. 라벨마다 두꺼운 도안 글자, 평면 그림, 갈색 마찰면 띠가 있다. 그림은 평판 인쇄처럼 단색 면으로 그린다.\n\n이 시스템은 현재 홈(`/`, `/en/`)에만 적용된다. 소스는 `_layouts/studio.html`과 `assets/home.css`다. 다른 페이지는 `assets/site.css` 또는 각자의 스타일을 쓴다. 다른 페이지로 넓히는 일은 이후 작업이다. 그 전에는 이 문서를 근거로 다른 페이지를 고치지 않는다.\n\n앱 화면 캡처, Snow Tail 아이콘, Marginary 아이콘은 아직 받지 못했다. 현재 라벨 그림은 이 자료를 대신해 그린 SVG다. 실제 앱 화면이 아니다.",
+    "keyCharacteristics": [
+      "틈 없이 붙은 원색 라벨",
+      "라벨 폭에 맞춰 크기가 정해지는 두꺼운 앱 이름",
+      "모든 라벨 아래에 있는 높이 56px의 갈색 마찰면",
+      "한 번에 하나만 열리는 흰 속갑",
+      "그림자와 그라데이션이 없는 평면 그림"
+    ],
+    "rules": [
+      {
+        "name": "The 주홍은 스튜디오 Rule",
+        "body": "주홍을 앱 라벨의 바탕색으로 쓰지 않는다. 주홍 면은 스튜디오가 말하는 자리다. 공용 성냥개비의 머리는 그림이므로 주홍을 쓴다.",
+        "section": "colors"
+      },
+      {
+        "name": "The 이웃은 다른 색 Rule",
+        "body": "옆이나 위아래로 닿는 라벨에는 서로 다른 색을 쓴다. 라벨 사이에 틈과 테두리가 없으므로, 색이 경계를 만든다.",
+        "section": "colors"
+      },
+      {
+        "name": "The 정해진 잉크 Rule",
+        "body": "라벨 색이 글자 색을 정한다. 파랑, 초록, 남색에는 흰 글자를 쓴다. 노랑, 민트, 주황에는 남색 글자를 쓴다.",
+        "section": "colors"
+      },
+      {
+        "name": "The 이름은 라벨 폭에 맞춘다 Rule",
+        "body": "앱 이름의 크기를 앱마다 손으로 정하지 않는다. 레이아웃이 글자 수로 `--n`을 계산하고, CSS가 라벨 폭을 `--n`으로 나눠 크기를 정한다. 한글이 들어간 이름은 글자 수에 1.6을 곱한다.",
+        "section": "typography"
+      },
+      {
+        "name": "The 단어를 끊지 않는다 Rule",
+        "body": "본문은 `word-break: keep-all`을 쓴다. 세로로 쌓는 한국어 스튜디오 이름만 글자마다 끊는다.",
+        "section": "typography"
+      },
+      {
+        "name": "The 틈 없음 Rule",
+        "body": "라벨 사이에 `gap`, 바깥 여백, 테두리를 넣지 않는다.",
+        "section": "layout"
+      },
+      {
+        "name": "The 움직임은 속갑 Rule",
+        "body": "새 움직임을 더하지 않는다. 홈의 움직임은 겉갑이 밀리는 동작과, 그 동작에 딸린 엄지 홈의 반응뿐이다.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do 새 앱을 `_data/apps.yml`에 추가하고, 레이아웃은 그대로 둔다.",
+      "Do 앱마다 l, m, s 중 하나를 고른다. 대표 앱에 l을 쓴다.",
+      "Do 전용 그림이 없는 앱에는 공용 성냥개비 그림을 쓴다.",
+      "Do 앱 이름을 Gasoek One으로 쓰고, 나머지 글을 Gothic A1 500 또는 800으로 쓴다.",
+      "Do 새 라벨을 폭 390px, 1024px, 1280px, 1440px에서 확인한다. 앱 이름이 엄지 홈에 닿지 않는지 본다."
+    ],
+    "donts": [
+      "Don't 앱 라벨의 바탕에 주홍(#d3301c)을 쓰지 않는다.",
+      "Don't 앱을 같은 크기의 아이콘 카드 격자로 바꾸지 않는다.",
+      "Don't 라벨에 틈, 둥근 모서리, 그림자를 넣지 않는다.",
+      "Don't 낡은 종이 질감과 담배를 떠올리는 그림을 쓰지 않는다.",
+      "Don't 받지 않은 앱 화면 캡처와 아이콘을 만들어 내지 않는다.",
+      "Don't 다른 페이지에 `assets/home.css`를 바로 연결하지 않는다. 이 파일은 `body`, `a`, `h1`, `summary`의 모양을 바꾼다."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "10902921cf605e80294881a13358b252939fe8b1bc54ed49701cb6275a1a2964"
+  }
+}

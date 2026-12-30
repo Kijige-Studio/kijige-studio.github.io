@@ -1,0 +1,9 @@
+<svg class="art" viewBox="0 0 420 230" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+  <path d="M136 26h148q14 0 14 14v220H122V40q0-14 14-14z" fill="#1b1c3a"/>
+  <path d="M134 50h152v200H134z" fill="#7fd0c0"/>
+  <path d="M192 104l58 34-58 34z" fill="#fff"/>
+  <path d="M-900 6H1320V18H-900z" fill="#f8c51c"/>
+  <defs><pattern id="fold" width="44" height="260" patternUnits="userSpaceOnUse"><path d="M0 0h44v260H0z" fill="#e8472f"/><path d="M26 0h18v260H26z" fill="#a82413"/></pattern></defs>
+  <path d="M-900 18H226Q208 130 188 260H-900zM1320 18H298Q292 130 300 260H1320z" fill="url(#fold)"/>
+  <g fill="#e0a80f"><path d="M-900 18H226l-3 16H-900zM1320 18H298l-1 16H1320z"/></g>
+</svg>

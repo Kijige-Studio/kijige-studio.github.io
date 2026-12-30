@@ -7,3 +7,5 @@ plugins:
   - jekyll-sitemap
 exclude:
   - README.md
+  - PRODUCT.md
+  - DESIGN.md
