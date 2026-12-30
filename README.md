@@ -14,7 +14,16 @@
 2. 전용 그림이 있으면 `_includes/labels/<id>.svg`로 넣고 `art: true`를 적는다. 없으면 공용 성냥개비 그림이 나온다.
 3. 휴대폰에서 스토어로 바로 이동하는 소개 페이지에는 링크에 `?stay`를 붙인다.
 
-홈의 언어별 문구는 `_data/home.yml`에, 스타일은 `assets/home.css`에 있다. 다른 페이지는 `assets/site.css`를 쓴다.
+## 앱 페이지 추가하기
+
+1. `/<id>/` 아래에 마크다운 파일을 만들고 `layout: app`을 적는다. `<id>`는 `_data/apps.yml`의 `id`와 같아야 한다.
+2. `/<id>/`와 `/<id>/en/`은 소개 페이지가 된다. 나머지 주소는 문서 페이지가 된다.
+3. 스토어 링크는 `stores`에, 앱 화면은 `shots`에 적는다. 화면 파일은 `assets/shots/`에 넣는다.
+4. 다른 언어 페이지가 `<주소>en/`이 아니면 `other`에 주소를 적는다. 나머지 필드의 뜻은 `_layouts/app.html` 위쪽 주석에 있다.
+
+Snow Tail과 Marginary의 마크다운은 원본과 같은 `snowtail`, `policy` 레이아웃을 쓴다. 두 레이아웃은 `app`을 부른다.
+
+레이아웃의 언어별 문구는 `_data/home.yml`에 있다. 디자인 규칙과 스타일 파일의 역할은 `DESIGN.md`에 있다.
 
 ## 주의 사항
 

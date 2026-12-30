@@ -38,7 +38,7 @@ web
 - Snow Tail 페이지의 원본은 `Snow-Tail/site`에 있다. 원본을 먼저 고친 뒤 이 저장소로 복사한다.
 - Marginary 페이지 문구의 원본은 `hevinxx/marginary` 저장소의 `docs/store/`에 있다. 원본을 먼저 고친 뒤 이 저장소로 복사한다.
 - 사업자 정보의 원본은 `_data/business.yml` 하나다. Jekyll 레이아웃을 쓰는 페이지의 푸터에 반영된다.
-- 10p 소개 페이지와 Kurtain 페이지는 레이아웃을 쓰지 않는 독립 HTML이다. 이 페이지에는 사업자 정보 푸터가 없다.
+- 앱의 소개 페이지와 문서 페이지는 모두 `_layouts/app.html`을 쓴다.
 
 ## Capabilities and Constraints
 
@@ -78,13 +78,15 @@ web
 
 - 앱 아이콘: `10p/icon.png`(256×256), `kurtain/app/icon.png`(192×192)
 - Snow Tail 공유 이미지: `snow-tail/og-image.png`(1024×500)
+- 앱 그래픽: `assets/art/`와 `_includes/labels/`. 출처는 `DESIGN.md`에 있다.
+- 앱 화면: `assets/shots/`의 Snow Tail, 10p, Kurtain 화면. 스튜디오의 마케팅 폴더에 있는 실제 화면을 줄인 파일이다.
 - 앱 설명과 기능 문구: 각 앱의 소개 페이지
 - 사업자 정보: `_data/business.yml`
 
 저장소에 없는 자료는 다음과 같다. 만들어 내지 않는다.
 
 - 스튜디오 로고, 제작자 소개와 사진
-- 앱 화면 캡처, Snow Tail과 Marginary의 아이콘 파일
+- Marginary 화면 캡처(새 이름이 나오고 다른 사람의 영상이 없는 것)
 - 이용자 후기, 다운로드 수, 평점, 언론 보도, 수상 이력
 
 ## Product Principles

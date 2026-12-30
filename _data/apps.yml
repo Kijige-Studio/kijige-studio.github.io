@@ -1,20 +1,32 @@
 # 홈에 나오는 앱 목록. 여기에 항목을 추가하면 한국어 홈(/)과 영어 홈(/en/)에 함께 나온다.
 #
 # size   l(한 줄 전체) | m(한 줄에 최대 3개) | s(한 줄에 최대 4개). l, m, s 순서로 적는다.
-# color  blue | yellow | green | navy | mint | orange. 이웃한 라벨과 다른 색을 고른다. 주홍은 스튜디오 색이다.
+# color  sky | blue | plum | yellow | green | navy | mint | orange. 앱의 실제 색과 가까운 색을 고른다. 이웃한 라벨과 다른 색을 고른다. 주홍은 스튜디오 색이다.
 # art    true면 _includes/labels/<id>.svg를 그린다. 없으면 공용 성냥개비 그림이 나온다.
 # open   true면 처음부터 열려 있다. 한 앱에만 쓴다.
 # status 출시 전에만 적는다. 적으면 kind 대신 나온다.
 # notice 제휴 관계 고지. 홈 맨 아래에 나온다.
+# bilingual true면 한국어 소개 페이지에 영어 문구와 링크를 함께 적는다. 영어 소개 페이지가 따로 없고 본문이 두 언어일 때 쓴다.
+#        이때 shots에 en도 적는다.
+# stores 받을 수 있는 스토어. 소개 페이지의 마찰면에 링크로 나온다.
+# shots  소개 페이지의 화면. 파일은 assets/shots/에 있다. 글은 그 페이지의 언어로 적는다.
 # links  첫 링크가 대표 링크이며 크게 나온다. 앱 설명은 언어별로 적는다. 주소도 언어별로 적는다. lang은 도착 페이지의 언어가 홈과 다를 때만 적는다.
 
 - id: snow-tail
   name: Snow Tail
   size: l
-  color: blue
+  color: sky
   art: true
   open: true
   platforms: Android · iOS
+  bilingual: true
+  stores:
+    - { name: Google Play, url: "https://play.google.com/store/apps/details?id=io.hevinxx.snowtail" }
+    - { name: App Store, url: "https://apps.apple.com/app/id6836663697" }
+  shots:
+    - { file: snow-tail-match, height: 1138, text: 같은 색 눈덩이 3개를 모읍니다, en: Collect 3 of the same color, alt: 줄지어 구르는 눈덩이 앞에 노란 눈덩이 두 개가 놓인 게임 화면 }
+    - { file: snow-tail-snowman, height: 1138, text: 눈사람이 됩니다, en: Build a snowman, alt: 노란 눈덩이 세 개로 만든 눈사람이 웃는 게임 화면 }
+    - { file: snow-tail-jump, height: 1138, text: 점프대에서 날아오릅니다, en: Fly off the jump, alt: 눈덩이 줄이 별빛 속에서 공중에 떠 있는 게임 화면 }
   ko:
     kind: 퍼즐 액션 게임
     line: 같은 색 눈덩이를 모아 눈사람을 만듭니다
@@ -36,9 +48,16 @@
 - id: 10p
   name: 10p
   size: m
-  color: yellow
+  color: blue
   art: true
   platforms: Android · iOS
+  stores:
+    - { name: App Store, url: "https://apps.apple.com/app/id1671311718" }
+    - { name: Google Play, url: "https://play.google.com/store/apps/details?id=io.hevinxx.one_o_p" }
+  shots:
+    - { file: 10p-stats, height: 1391, text: 독서 통계, alt: 연속 기록과 월별·연도별 읽은 쪽수가 나오는 독서 통계 화면 }
+    - { file: 10p-memo, height: 1391, text: 메모 모아보기, alt: 책을 읽으며 남긴 메모가 목록으로 나오는 화면 }
+    - { file: 10p-streak, height: 640, text: 연속 기록 카드, alt: 23일 연속이라고 적힌 연속 기록 카드 }
   ko:
     kind: 독서 기록
     line: 오늘 읽은 만큼 기록해 보세요
@@ -57,9 +76,15 @@
 - id: kurtain
   name: Kurtain
   size: m
-  color: green
+  color: plum
   art: true
   platforms: Android
+  stores:
+    - { name: Google Play, url: "https://play.google.com/store/apps/details?id=io.hevinxx.kurtain" }
+  shots:
+    - { file: kurtain-reels, height: 1493, text: Reels is covered, alt: "A stretching cat in front of a dark curtain, with the words It's okay to stop here and rest a while" }
+    - { file: kurtain-explore, height: 1493, text: Explore is covered. Search stays, alt: The Instagram search bar above a dark curtain that covers the recommendation feed }
+    - { file: kurtain-settings, height: 1493, text: Turn each one on or off, alt: Kurtain settings with separate switches for Reels and the Explore feed }
   ko:
     kind: 화면 가리기
     line: 릴스와 탐색 피드를 가립니다
@@ -80,7 +105,7 @@
 - id: marginary
   name: Marginary
   size: m
-  color: navy
+  color: yellow
   art: true
   platforms: Chrome
   ko:

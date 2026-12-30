@@ -1,0 +1,168 @@
+{%- comment %}
+  앱의 소개 페이지와 문서 페이지. 주소의 첫 마디로 _data/apps.yml의 앱을 찾는다.
+  /<앱>/과 /<앱>/en/은 소개(intro), 나머지는 문서(doc)다.
+  other   다른 언어 페이지의 주소. 적지 않으면 <주소>en/ 규칙으로 찾는다.
+  bare    true면 화면과 앱 안의 이동 링크를 뺀다.
+  og_icon 공유 미리보기와 탭에 쓰는 앱 아이콘.
+  head    <head>에 넣을 HTML. 스토어 이동 스크립트에 쓴다.
+  snowtail 레이아웃의 페이지는 본문의 <script>를 <head>로 옮긴다. 다른 페이지의 본문 스크립트는 그대로 둔다.
+{% endcomment -%}
+{%- assign lang = page.lang | default: 'ko' -%}
+{%- assign t = site.data.home[lang] -%}
+{%- assign parts = page.url | split: '/' -%}
+{%- assign app = site.data.apps | where: 'id', parts[1] | first -%}
+{%- assign a = app[lang] -%}
+{%- capture root %}/{{ app.id }}/{% endcapture -%}
+{%- capture root_en %}/{{ app.id }}/en/{% endcapture -%}
+{%- assign kind = 'doc' -%}
+{%- if page.url == root or page.url == root_en or page.intro %}{% assign kind = 'intro' %}{% endif -%}
+{%- assign both = false -%}
+{%- if kind == 'intro' and app.bilingual and lang == 'ko' %}{% assign both = true %}{% endif -%}
+{%- assign other = page.other -%}
+{%- unless other -%}
+  {%- if lang == 'ko' %}{% assign guess = page.url | append: 'en/' %}{% else %}{% assign guess = page.url | replace: '/en/', '/' %}{% endif -%}
+  {%- assign found = site.pages | where: 'url', guess | first -%}
+  {%- if found and guess != page.url %}{% assign other = guess %}{% endif -%}
+{%- endunless -%}
+{%- comment %} 본문 첫 줄의 언어 링크는 위쪽 이동 줄에 이미 있으므로 뺀다. {% endcomment -%}
+{%- capture switch %}<p><a href="{{ other }}">{{ t.other.label }}</a></p>{% endcapture -%}
+{%- assign body = content | replace_first: switch, '' -%}
+{%- comment %}
+  Snow Tail의 스토어 이동 스크립트를 <head>의 CSS 앞으로 옮긴다. 본문에 두면 글꼴 CSS를 기다린 뒤 이동한다.
+  Snow Tail 마크다운은 원본이 다른 저장소에 있어서 head 필드로 옮기지 않는다.
+  다른 페이지의 본문 스크립트는 본문 요소를 고칠 수 있으므로 옮기지 않는다.
+{% endcomment -%}
+{%- assign script = '' -%}
+{%- if page.layout == 'snowtail' and body contains '<script>' -%}
+  {%- assign rest = body | split: '<script>' | last | split: '</script>' | first -%}
+  {%- capture script %}<script>{{ rest }}</script>{% endcapture -%}
+  {%- assign body = body | replace_first: script, '' -%}
+{%- endif -%}
+{%- assign og_title = page.og_title | default: page.title -%}
+{%- assign desc = page.description | default: site.description -%}
+{%- assign og_desc = page.og_description | default: desc -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.title }}</title>
+    <meta name="robots" content="index, follow">
+    {%- if page.head %}
+    {{ page.head }}
+    {%- endif %}
+    {%- if script != '' %}
+    {{ script }}
+    {%- endif %}
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    {%- if other %}
+    <link rel="alternate" hreflang="{{ lang }}" href="{{ page.url | absolute_url }}">
+    <link rel="alternate" hreflang="{{ t.other.lang }}" href="{{ other | absolute_url }}">
+    {%- endif %}
+    {%- if desc %}
+    <meta name="description" content="{{ desc | escape }}">
+    {%- endif %}
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="{{ site.title }}">
+    <meta property="og:title" content="{{ og_title | escape }}">
+    {%- if og_desc %}
+    <meta property="og:description" content="{{ og_desc | escape }}">
+    {%- endif %}
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    {%- if page.og_image %}
+    <meta property="og:image" content="{{ page.og_image | absolute_url }}">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="500">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="{{ page.og_image | absolute_url }}">
+    {%- elsif page.og_icon %}
+    <meta property="og:image" content="{{ page.og_icon | absolute_url }}">
+    <link rel="icon" href="{{ page.og_icon }}">
+    <link rel="apple-touch-icon" href="{{ page.og_icon }}">
+    {%- endif %}
+    <link rel="preload" href="/assets/fonts/gasoek-one-core.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@500;800&amp;display=swap">
+    <link rel="stylesheet" href="/assets/base.css">
+    <link rel="stylesheet" href="/assets/page.css">
+  </head>
+  <body class="{{ kind }} {{ app.color }}">
+    {%- assign n = app.name | size | plus: 0.5 %}
+    <header class="label" style="--n:{{ n }}">
+      {%- if app.art %}{% capture art %}labels/{{ app.id }}.svg{% endcapture %}{% include {{ art }} %}{% else %}{% include labels/matches.svg id=app.id %}{% endif %}
+      {%- if kind == 'intro' %}
+      <h1><span class="name">{{ app.name }}</span></h1>
+      <p class="line">{{ a.line }}{% if both %}<span lang="en">{{ app.en.line }}</span>{% endif %}</p>
+      {%- else %}
+      <h1><span class="name">{{ app.name }}</span> {{ page.title | remove_first: app.name | strip }}</h1>
+      {%- endif %}
+      <p class="strike">
+        {%- if kind == 'intro' and app.stores %}
+        {%- for s in app.stores %}
+        <a href="{{ s.url }}">{{ t.get | replace: '%', s.name }}</a>
+        {%- endfor %}
+        {%- else %}
+        <span>{{ a.status | default: a.kind }}</span><span>{{ app.platforms }}</span>
+        {%- endif %}
+      </p>
+    </header>
+    <div class="tray">
+      <nav>
+        <div>
+        <a class="home" href="{% if lang == 'en' %}/en/{% else %}/{% endif %}">{{ t.studio }}</a>
+        {%- unless page.bare %}
+        {%- for link in a.links %}
+        {%- assign path = link.url | split: '?' | first %}
+        {%- unless kind == 'intro' and forloop.first %}
+        <a href="{{ link.url }}"{% if link.lang %} hreflang="{{ link.lang }}"{% endif %}{% if path == page.url %} aria-current="page"{% endif %}>{{ link.label }}</a>
+        {%- endunless %}
+        {%- endfor %}
+        {%- if other %}
+        <a href="{{ other }}" hreflang="{{ t.other.lang }}" lang="{{ t.other.lang }}">{{ t.other.label }}</a>
+        {%- endif %}
+        {%- endunless %}
+        </div>
+        {%- if both %}
+        <div lang="en">
+          <a class="home" href="/en/" hreflang="en">{{ site.data.home.en.studio }}</a>
+          {%- for link in app.en.links offset: 1 %}
+          <a href="{{ link.url }}" hreflang="en">{{ link.label }}</a>
+          {%- endfor %}
+        </div>
+        {%- endif %}
+      </nav>
+      {%- assign sections = body | split: '<h2' %}
+      <main>
+        {%- if kind == 'intro' and app.shots and page.bare != true %}
+        <div class="text lead">{{ sections[0] }}</div>
+        <div class="shots" role="region" aria-label="{{ t.shots }}" tabindex="0">
+          {%- for s in app.shots %}
+          <figure>
+            <img src="/assets/shots/{{ s.file }}.webp" width="640" height="{{ s.height }}" alt="{{ s.alt | escape }}">
+            <figcaption>{{ s.text }}{% if both and s.en %}<span lang="en">{{ s.en }}</span>{% endif %}</figcaption>
+          </figure>
+          {%- endfor %}
+        </div>
+        {%- if sections.size > 1 %}
+        <div class="text">{% for s in sections offset: 1 %}<h2{{ s }}{% endfor %}</div>
+        {%- endif %}
+        {%- else %}
+        <div class="text{% if kind == 'intro' %} lead{% endif %}">{{ body }}</div>
+        {%- endif %}
+        {%- if kind == 'doc' and sections.size > 6 %}
+        <nav class="toc" aria-label="{{ t.toc }}">
+          <p>{{ t.toc }}</p>
+          <ul>
+            {%- for s in sections offset: 1 %}
+            {%- assign head = s | split: '</h2>' | first %}
+            {%- assign id = head | split: 'id="' | last | split: '"' | first %}
+            <li><a href="#{{ id }}">{{ head | split: '>' | last }}</a></li>
+            {%- endfor %}
+          </ul>
+        </nav>
+        {%- endif %}
+      </main>
+      {% include business.html %}
+    </div>
+  </body>
+</html>

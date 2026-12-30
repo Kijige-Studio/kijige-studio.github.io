@@ -1,15 +1,8 @@
-<svg class="art" viewBox="0 0 790 394" preserveAspectRatio="xMinYMax meet" aria-hidden="true">
+{% comment %} 눈덩이와 나무는 게임에 쓰는 그림이다. {% endcomment %}<svg class="art" viewBox="0 0 790 394" preserveAspectRatio="xMinYMax meet" aria-hidden="true">
   <g fill="#fff"><circle cx="700" cy="48" r="7"/><circle cx="770" cy="170" r="5"/><circle cx="838" cy="70" r="6"/><circle cx="1010" cy="44" r="5"/><circle cx="1100" cy="120" r="7"/><circle cx="1330" cy="90" r="6"/><circle cx="1480" cy="150" r="5"/></g>
-  <g fill="#1b1c3a"><path d="M846 334l44-104 44 104zM854 280l36-88 36 88z"/><path d="M1068 360l52-122 52 122zM1078 296l42-102 42 102z"/><path d="M1300 390l52-122 52 122zM1310 326l42-102 42 102z"/></g>
-  <path d="M-600 148L2400 583V900H-600z" fill="#dcebff"/>
-  <path d="M-600 226L580 397H-600z" fill="#b9d4fb"/>
-  <g><circle cx="86" cy="210" r="38" fill="#f8c51c"/><circle cx="168" cy="221" r="39" fill="#7fd0c0"/><circle cx="252" cy="232" r="40" fill="#e8472f"/><circle cx="338" cy="243" r="42" fill="#f8c51c"/><circle cx="428" cy="254" r="44" fill="#7fd0c0"/><circle cx="522" cy="265" r="47" fill="#e8472f"/></g>
-  <g fill="#fff"><circle cx="636" cy="246" r="84"/><circle cx="548" cy="338" r="8"/><circle cx="526" cy="322" r="5"/><circle cx="572" cy="352" r="6"/><circle cx="742" cy="336" r="7"/><circle cx="758" cy="316" r="5"/></g>
-  <path d="M716 220a84 84 0 0 1-122 99 96 96 0 0 0 122-99z" fill="#b9d4fb"/>
-  <g fill="#1b1c3a"><circle cx="612" cy="240" r="11"/><circle cx="672" cy="240" r="11"/></g>
-  <path d="M628 264q14 17 28 0" fill="none" stroke="#1b1c3a" stroke-width="6" stroke-linecap="round"/>
-  <g fill="#e8472f"><circle cx="592" cy="260" r="8"/><circle cx="692" cy="260" r="8"/></g>
-  <g fill="#f8c51c"><circle cx="1010" cy="336" r="48"/><circle cx="1010" cy="268" r="37"/><circle cx="1010" cy="212" r="29"/></g>
-  <path d="M976 262l-42-24m12-10l2 16M1044 262l42-24m-12-10l-2 16" fill="none" stroke="#1b1c3a" stroke-width="7" stroke-linecap="round"/>
-  <path d="M994 211q5-7 10 0M1016 211q5-7 10 0M1002 221q8 9 16 0" fill="none" stroke="#1b1c3a" stroke-width="4" stroke-linecap="round"/>
+  <image href="/assets/art/snow-tail-tree.webp" x="850" y="210" width="100" height="168"/><image href="/assets/art/snow-tail-tree.webp" x="1080" y="203" width="126" height="211"/><image href="/assets/art/snow-tail-tree.webp" x="1310" y="248" width="118" height="198"/>
+  <path d="M-600 148L2400 583V900H-600z" fill="#edf3fc"/>
+  <path d="M-600 246L580 417V900H-600z" fill="#dce7f7"/>
+  <ellipse cx="99" cy="247" rx="34" ry="11" fill="#8fa6d6" opacity=".45"/><image href="/assets/art/snow-tail-yellow.webp" x="52" y="182" width="72" height="69"/><ellipse cx="176" cy="259" rx="37" ry="12" fill="#8fa6d6" opacity=".45"/><image href="/assets/art/snow-tail-blue-face.webp" x="125" y="190" width="78" height="75"/><ellipse cx="256" cy="270" rx="39" ry="12" fill="#8fa6d6" opacity=".45"/><image href="/assets/art/snow-tail-red.webp" x="203" y="197" width="82" height="79"/><ellipse cx="342" cy="281" rx="42" ry="13" fill="#8fa6d6" opacity=".45"/><image href="/assets/art/snow-tail-green.webp" x="285" y="203" width="88" height="84"/><ellipse cx="433" cy="294" rx="45" ry="14" fill="#8fa6d6" opacity=".45"/><image href="/assets/art/snow-tail-yellow.webp" x="372" y="210" width="94" height="90"/><ellipse cx="529" cy="308" rx="48" ry="15" fill="#8fa6d6" opacity=".45"/><image href="/assets/art/snow-tail-red.webp" x="463" y="217" width="102" height="98"/>
+  <ellipse cx="662" cy="324" rx="84" ry="26" fill="#8fa6d6" opacity=".45"/><image href="/assets/art/snow-tail-head.webp" x="548" y="168" width="176" height="169"/>
 </svg>
