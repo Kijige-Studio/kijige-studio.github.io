@@ -63,5 +63,28 @@
         {% include business.html %}
       </section>
     </main>
+    <script>
+      // 라벨을 열면 위쪽의 열린 라벨이 닫히면서 누른 라벨이 위로 밀린다.
+      // 여닫는 동안(home.css의 --slide-time) 누른 라벨을 제자리에 둔다. 사용자가 스크롤하면 멈춘다.
+      (function () {
+        var held = null;
+        ["touchstart", "wheel", "keydown"].forEach(function (type) {
+          addEventListener(type, function () { held = null; }, { passive: true, capture: true });
+        });
+        document.querySelectorAll(".box > summary").forEach(function (label) {
+          label.addEventListener("click", function () {
+            var box = label.parentNode;
+            var top = box.getBoundingClientRect().top;
+            var end = performance.now() + 700;
+            held = box;
+            requestAnimationFrame(function hold(now) {
+              if (held !== box) return;
+              scrollBy(0, box.getBoundingClientRect().top - top);
+              if (now < end) requestAnimationFrame(hold);
+            });
+          });
+        });
+      })();
+    </script>
   </body>
 </html>
