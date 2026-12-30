@@ -1,0 +1,67 @@
+{%- assign t = site.data.home[page.lang] -%}
+{%- assign count = site.data.apps | size -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="google-site-verification" content="MjXUS5BIQjXTTY1Mg54KPnG9f4RLPDRrUrgFyQNuYfQ" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ t.title }}</title>
+    <meta name="description" content="{{ t.about }}">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#d3301c">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link rel="alternate" hreflang="ko" href="{{ '/' | absolute_url }}">
+    <link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{ t.title }}">
+    <meta property="og:description" content="{{ t.about }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <link rel="preload" href="/assets/fonts/gasoek-one-core.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@500;800&amp;display=swap">
+    <link rel="stylesheet" href="/assets/home.css">
+  </head>
+  <body>
+    <header class="studio">
+      <h1>{{ t.studio }}</h1>
+      <p class="count">{{ t.count | replace: '%', count }}</p>
+      <nav class="strike">
+        <a href="mailto:{{ site.data.business.email }}">{{ t.contact }}</a>
+        <a href="{{ t.other.url }}" hreflang="{{ t.other.lang }}" lang="{{ t.other.lang }}">{{ t.other.label }}</a>
+      </nav>
+    </header>
+    <main class="boxes">
+      {%- for app in site.data.apps %}
+      {%- assign a = app[page.lang] %}
+      {%- comment %} 한글은 라틴 글자보다 1.6배 넓다. 이름이 라벨 폭에 맞게 글자 수를 보정한다. {% endcomment %}
+      {%- assign n = app.name | size %}{% assign encoded = app.name | url_encode %}{% if encoded contains '%E' %}{% assign n = n | times: 1.6 %}{% endif %}{% assign n = n | plus: 0.5 %}
+      <details class="box {{ app.size }} {{ app.color }}" id="{{ app.id }}" name="box"{% if app.open %} open{% endif %}>
+        <summary style="--n:{{ n }}">
+          {%- if app.art %}{% capture art %}labels/{{ app.id }}.svg{% endcapture %}{% include {{ art }} %}{% else %}{% include labels/matches.svg id=app.id %}{% endif %}
+          <span class="notch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></span>
+          <h2>{{ app.name }}</h2>
+          <span class="line">{{ a.line }}</span>
+          <span class="strike"><span>{{ a.status | default: a.kind }}</span><span class="platforms">{{ app.platforms }}</span></span>
+        </summary>
+        <div class="tray">
+          <p>{{ a.body }}</p>
+          <ul>
+            {%- for link in a.links %}
+            <li><a href="{{ link.url }}"{% if link.lang %} hreflang="{{ link.lang }}"{% endif %}>{{ link.label }}</a></li>
+            {%- endfor %}
+          </ul>
+        </div>
+      </details>
+      {%- endfor %}
+      <section class="about">
+        <p>{{ t.about }}</p>
+        <ul class="notices">
+          {%- for app in site.data.apps %}{% assign a = app[page.lang] %}{% if a.notice %}
+          <li>{{ a.notice }}</li>{% endif %}{% endfor %}
+        </ul>
+        {% include business.html %}
+      </section>
+    </main>
+  </body>
+</html>

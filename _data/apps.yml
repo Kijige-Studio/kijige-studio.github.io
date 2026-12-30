@@ -1,0 +1,103 @@
+# 홈에 나오는 앱 목록. 여기에 항목을 추가하면 한국어 홈(/)과 영어 홈(/en/)에 함께 나온다.
+#
+# size   l(한 줄 전체) | m(한 줄에 최대 3개) | s(한 줄에 최대 4개). l, m, s 순서로 적는다.
+# color  blue | yellow | green | navy | mint | orange. 이웃한 라벨과 다른 색을 고른다. 주홍은 스튜디오 색이다.
+# art    true면 _includes/labels/<id>.svg를 그린다. 없으면 공용 성냥개비 그림이 나온다.
+# open   true면 처음부터 열려 있다. 한 앱에만 쓴다.
+# status 출시 전에만 적는다. 적으면 kind 대신 나온다.
+# notice 제휴 관계 고지. 홈 맨 아래에 나온다.
+# links  첫 링크가 대표 링크이며 크게 나온다. 앱 설명은 언어별로 적는다. 주소도 언어별로 적는다. lang은 도착 페이지의 언어가 홈과 다를 때만 적는다.
+
+- id: snow-tail
+  name: Snow Tail
+  size: l
+  color: blue
+  art: true
+  open: true
+  platforms: Android · iOS
+  ko:
+    kind: 퍼즐 액션 게임
+    line: 같은 색 눈덩이를 모아 눈사람을 만듭니다
+    body: 눈덩이가 산을 굴러 내려가며 같은 색 눈덩이 3개를 모아 눈사람을 만드는 게임입니다. 한 판은 1~3분입니다.
+    links:
+      # stay가 없으면 휴대폰에서 스토어로 바로 이동한다.
+      - { label: 소개 보기, url: /snow-tail/?stay }
+      - { label: 고객지원, url: /snow-tail/support/ }
+      - { label: 개인정보처리방침, url: /snow-tail/privacy/ }
+  en:
+    kind: Puzzle-action game
+    line: Match snowballs, build snowmen
+    body: Roll down the mountain, collect 3 snowballs of the same color, and build snowmen. Each run takes 1–3 minutes.
+    links:
+      - { label: See Snow Tail, url: /snow-tail/?stay }
+      - { label: Support, url: /snow-tail/support/en/ }
+      - { label: Privacy, url: /snow-tail/privacy/en/ }
+
+- id: 10p
+  name: 10p
+  size: m
+  color: yellow
+  art: true
+  platforms: Android · iOS
+  ko:
+    kind: 독서 기록
+    line: 오늘 읽은 만큼 기록해 보세요
+    body: 많이 읽지 않아도 괜찮아요. 조금씩, 매일 이어 가는 독서 기록입니다.
+    links:
+      - { label: 소개 보기, url: /10p/?stay }
+      - { label: 개인정보처리방침, url: /10p/privacy/ }
+  en:
+    kind: Reading log
+    line: Log what you read today
+    body: You don't have to read a lot. Keep a reading log a little at a time, every day.
+    links:
+      - { label: See 10p (Korean), url: /10p/?stay, lang: ko }
+      - { label: Privacy (Korean), url: /10p/privacy/, lang: ko }
+
+- id: kurtain
+  name: Kurtain
+  size: m
+  color: green
+  art: true
+  platforms: Android
+  ko:
+    kind: 화면 가리기
+    line: 릴스와 탐색 피드를 가립니다
+    body: 인스타그램 릴스와 탐색 피드를 가립니다. 검색은 그대로 씁니다. 어떤 데이터도 기기 밖으로 보내지 않습니다.
+    notice: Kurtain은 Instagram, Meta와 제휴하거나 승인·후원을 받은 앱이 아닙니다.
+    links:
+      - { label: 소개 보기(영문), url: /kurtain/, lang: en }
+      - { label: 개인정보처리방침, url: /kurtain/ko/privacy/ }
+  en:
+    kind: Screen cover
+    line: Covers Reels and the Explore feed
+    body: Covers Instagram Reels and the Explore feed. Search keeps working. Nothing Kurtain reads ever leaves your device.
+    notice: Kurtain is not affiliated with, endorsed by, or sponsored by Instagram or Meta.
+    links:
+      - { label: See Kurtain, url: /kurtain/ }
+      - { label: Privacy, url: /kurtain/privacy/ }
+
+- id: marginary
+  name: Marginary
+  size: m
+  color: navy
+  art: true
+  platforms: Chrome
+  ko:
+    kind: 영상 요약
+    status: 출시 준비 중
+    line: 유튜브 영상을 옆에서 요약합니다
+    body: 유튜브 영상 옆에서 내 AI 계정으로 영상을 요약하는 크롬 확장 프로그램입니다.
+    notice: Marginary는 YouTube, OpenAI, Anthropic과 제휴하거나 보증을 받은 제품이 아닙니다.
+    links:
+      - { label: 소개 보기, url: /marginary/ }
+      - { label: 개인정보처리방침, url: /marginary/privacy/ }
+  en:
+    kind: Video summary
+    status: Coming soon
+    line: Summarizes YouTube videos beside the player
+    body: A Chrome extension that summarizes a YouTube video right beside it, using your own AI account.
+    notice: Marginary is not affiliated with or endorsed by YouTube, OpenAI, or Anthropic.
+    links:
+      - { label: See Marginary, url: /marginary/en/ }
+      - { label: Privacy, url: /marginary/privacy/en/ }

@@ -1,0 +1,9 @@
+<svg class="art" viewBox="0 0 330 210" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+  <path d="M-900 168H1230V400H-900z" fill="#e8472f"/>
+  <path d="M22 52v136q74-22 143 8 69-30 143-8V52z" fill="#1b1c3a"/>
+  <path d="M165 50C126 22 76 22 32 36v138c46-14 92-12 133 12 41-24 87-26 133-12V36c-44-14-94-14-133 14z" fill="#fff"/>
+  <path d="M165 50v136c12-8 25-13 38-17V29c-14 4-27 11-38 21z" fill="#ffe48a"/>
+  <path d="M56 66q42-10 84 6M56 92q42-10 84 6M56 118q42-10 84 6" fill="none" stroke="#e8472f" stroke-width="9" stroke-linecap="round"/>
+  <path d="M56 144q42-10 84 6M222 66q28-7 52-2M222 92q28-7 52-2M222 118q28-7 52-2M222 144q28-7 52-2" fill="none" stroke="#1b1c3a" stroke-width="9" stroke-linecap="round" opacity=".18"/>
+  <path d="M100 146l78-92 20 17-78 92-29 11z" fill="#0d7a5f"/><path d="M100 146l20 17-29 11z" fill="#1b1c3a"/><path d="M178 54l11-13 20 17-11 13z" fill="#e8472f"/>
+</svg>
