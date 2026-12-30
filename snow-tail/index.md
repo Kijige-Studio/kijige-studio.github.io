@@ -11,7 +11,9 @@ sitemap: true
 
 <script>
   // 공유 링크로 들어오면 기기 스토어로 바로 보낸다 (Snow Tail Specs/presentation/share.md #링크).
+  // 쿼리에 stay가 있으면 페이지에 머문다.
   (function () {
+    if (new URLSearchParams(location.search).has("stay")) return;
     var ANDROID_URL = "https://play.google.com/store/apps/details?id=io.hevinxx.snowtail";
     var IOS_URL = "https://apps.apple.com/app/id6836663697";
     var ua = navigator.userAgent || "";
