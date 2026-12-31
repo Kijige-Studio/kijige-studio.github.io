@@ -79,14 +79,14 @@ web
 - 앱 아이콘: `10p/icon.png`(256×256), `kurtain/app/icon.png`(192×192)
 - Snow Tail 공유 이미지: `snow-tail/og-image.png`(1024×500)
 - 앱 그래픽: `assets/art/`와 `_includes/labels/`. 출처는 `DESIGN.md`에 있다.
-- 앱 화면: `assets/shots/`의 Snow Tail, 10p, Kurtain 화면. 스튜디오의 마케팅 폴더에 있는 실제 화면을 줄인 파일이다.
+- 앱 화면: `assets/shots/`의 Snow Tail, 10p, Kurtain, Marginary 화면. 스튜디오의 마케팅 폴더에 있는 실제 화면을 줄인 파일이다.
+- 소개 영상: `assets/video/`의 Marginary 영상(한국어, 영어). 마케팅 폴더의 `002-snap` 가로 영상을 줄인 파일이다.
 - 앱 설명과 기능 문구: 각 앱의 소개 페이지
 - 사업자 정보: `_data/business.yml`
 
 저장소에 없는 자료는 다음과 같다. 만들어 내지 않는다.
 
 - 스튜디오 로고, 제작자 소개와 사진
-- Marginary 화면 캡처(새 이름이 나오고 다른 사람의 영상이 없는 것)
 - 이용자 후기, 다운로드 수, 평점, 언론 보도, 수상 이력
 
 ## Product Principles

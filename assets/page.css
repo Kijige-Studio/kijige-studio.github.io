@@ -49,7 +49,12 @@ main { flex: 1; }
 /* 앱 화면: 라벨 색이 속갑까지 이어진다. */
 .shots { display: grid; grid-template-columns: repeat(3, minmax(0, 260px)); align-items: start; gap: clamp(16px, 2vw, 32px); padding: 40px var(--side); background: var(--ground); color: var(--ink); }
 .shots:focus-visible { outline: 4px solid var(--ink); outline-offset: -10px; }
-.shots + .text { padding-top: 56px; }
+.shots.wide { grid-template-columns: repeat(2, minmax(0, 400px)); row-gap: 40px; }
+.movie { padding: 40px var(--side) 0; background: var(--ground); color: var(--ink); }
+.movie video { display: block; width: 100%; max-width: 832px; height: auto; aspect-ratio: 16 / 9; }
+.movie video:focus-visible { outline: 4px solid var(--ink); outline-offset: 4px; }
+.credit { padding: 0 var(--side) 32px; background: var(--ground); color: var(--ink); font-size: 14px; line-height: 1.6; }
+.shots + .text, .credit + .text { padding-top: 56px; }
 figure { margin: 0; }
 figure img { display: block; width: 100%; height: auto; }
 figcaption { margin-top: 12px; font-weight: 800; font-size: 16px; line-height: 1.45; }
@@ -73,6 +78,7 @@ figcaption { margin-top: 12px; font-weight: 800; font-size: 16px; line-height: 1
   .text th { min-width: 6.5em; }
   .doc .home { flex-basis: 100%; }
   .shots { grid-template-columns: repeat(3, 220px); overflow-x: auto; }
+  .shots.wide { grid-template-columns: repeat(4, min(300px, 78vw)); }
 }
 
 /* 넓은 화면: 라벨은 고정하고 속갑만 스크롤한다. */

@@ -14,12 +14,12 @@ Marginary is a Chrome extension that summarizes YouTube videos with your own AI 
 
 ## Four tabs
 
-Open a video and click `영상 요약하기` (Summarize video). Four tabs open in the panel on the right.
+Open a video and click `Summarize video`. Four tabs open in the panel on the right.
 
-- **Article (아티클):** Organizes the video into subheadings and paragraphs, with key scenes included.
-- **Timeline (타임라인):** Summarizes the content at each point where the topic changes.
-- **Script (스크립트):** Shows the original captions together with a translation.
-- **AI Chat (AI 채팅):** Answers your questions about the video and shows the times in the video that support the answer.
+- **Article:** Organizes the video into subheadings and paragraphs, with key scenes included.
+- **Timeline:** Summarizes the content at each point where the topic changes.
+- **Transcript:** Shows the original captions together with a translation.
+- **AI chat:** Answers your questions about the video and shows the times in the video that support the answer.
 
 Click a time to jump to that scene in the video. You can copy or download every tab as Markdown.
 
@@ -35,7 +35,7 @@ If you use an API key, usage is billed to your own API account.
 
 ## Data
 
-When you summarize a video, ask a question, or open the Script tab of a video that needs translation, Marginary sends the video's title, channel name, length, chapters, captions, and scene images, and your questions, to the AI company you chose. It asks for your consent the first time you use it. The developer does not receive your data, and your summaries and API keys are stored only in your browser.
+When you summarize a video, ask a question, or open the Transcript tab of a video that needs translation, Marginary sends the video's title, channel name, length, chapters, captions, and scene images, and your questions, to the AI company you chose. It asks for your consent the first time you use it. The developer does not receive your data, and your summaries and API keys are stored only in your browser.
 
 For details, see the [Privacy Policy](/marginary/privacy/en/).
 

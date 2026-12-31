@@ -133,16 +133,26 @@
       </nav>
       {%- assign sections = body | split: '<h2' %}
       <main>
-        {%- if kind == 'intro' and app.shots and page.bare != true %}
+        {%- assign shots = a.shots | default: app.shots %}
+        {%- if kind == 'intro' and shots and page.bare != true %}
         <div class="text lead">{{ sections[0] }}</div>
-        <div class="shots" role="region" aria-label="{{ t.shots }}" tabindex="0">
-          {%- for s in app.shots %}
+        {%- if a.movie %}
+        <figure class="movie">
+          <video src="/assets/video/{{ a.movie.file }}.mp4" poster="/assets/video/{{ a.movie.file }}.webp" width="1280" height="720" controls playsinline preload="none" aria-label="{{ a.movie.alt | escape }}"></video>
+          <figcaption>{{ a.movie.text }}</figcaption>
+        </figure>
+        {%- endif %}
+        <div class="shots{% if app.wide_shots %} wide{% endif %}" role="region" aria-label="{{ t.shots }}" tabindex="0">
+          {%- for s in shots %}
           <figure>
-            <img src="/assets/shots/{{ s.file }}.webp" width="640" height="{{ s.height }}" alt="{{ s.alt | escape }}">
+            <img src="/assets/shots/{{ s.file }}.webp" width="{{ s.width | default: 640 }}" height="{{ s.height }}" alt="{{ s.alt | escape }}">
             <figcaption>{{ s.text }}{% if both and s.en %}<span lang="en">{{ s.en }}</span>{% endif %}</figcaption>
           </figure>
           {%- endfor %}
         </div>
+        {%- if a.credit %}
+        <p class="credit">{{ a.credit }}</p>
+        {%- endif %}
         {%- if sections.size > 1 %}
         <div class="text">{% for s in sections offset: 1 %}<h2{{ s }}{% endfor %}</div>
         {%- endif %}
