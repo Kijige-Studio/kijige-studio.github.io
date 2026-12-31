@@ -10,6 +10,8 @@
 #        이때 shots에 en도 적는다.
 # stores 받을 수 있는 스토어. 소개 페이지의 마찰면에 링크로 나온다.
 # shots  소개 페이지의 화면. 파일은 assets/shots/에 있다. 글은 그 페이지의 언어로 적는다.
+# wide_shots 화면이 휴대폰 화면이 아닐 때 true. 화면을 한 줄에 2개씩 크게 놓는다.
+# 언어별 항목(ko, en) 안에 적는 것: shots(화면이 언어마다 다를 때), movie(소개 영상. 파일은 assets/video/의 mp4와 webp), credit(화면에 나오는 다른 사람의 저작물의 출처).
 # links  첫 링크가 대표 링크이며 크게 나온다. 앱 설명은 언어별로 적는다. 주소도 언어별로 적는다. lang은 도착 페이지의 언어가 홈과 다를 때만 적는다.
 
 - id: snow-tail
@@ -108,12 +110,20 @@
   color: yellow
   art: true
   platforms: Chrome
+  wide_shots: true
   ko:
     kind: 영상 요약
     status: 출시 준비 중
     line: 유튜브 영상을 옆에서 요약합니다
     body: 유튜브 영상 옆에서 내 AI 계정으로 영상을 요약하는 크롬 확장 프로그램입니다.
     notice: Marginary는 YouTube, OpenAI, Anthropic과 제휴하거나 보증을 받은 제품이 아닙니다.
+    movie: { file: marginary-ko, text: 17초 소개 영상. 소리가 나옵니다, alt: "마지너리 소개 영상. 눈이 큰 캐릭터가 쌓인 영상을 삼켜 아티클로 내놓고, 시각을 누르고, 질문에 답하고, 마크다운 파일을 노트에 넣습니다" }
+    shots:
+      - { file: marginary-article-ko, width: 800, height: 833, text: 영상을 아티클로 읽습니다, alt: "아티클 탭. 문단 사이에 영상의 장면 이미지와 시각이 있고, 아래에 마크다운 복사와 다운로드 버튼이 있는 화면" }
+      - { file: marginary-timeline-ko, width: 800, height: 833, text: 시각을 누르면 그 장면으로 이동합니다, alt: "타임라인 탭. 시각마다 영상의 내용을 한 줄씩 정리한 화면" }
+      - { file: marginary-chat-ko, width: 800, height: 833, text: 답에 근거가 나온 시각이 붙습니다, alt: "AI 채팅 탭. 영상의 핵심을 묻는 질문과, 근거 시각이 붙은 답이 나오는 화면" }
+      - { file: marginary-connect-ko, width: 800, height: 855, text: 내 AI 계정을 연결합니다, alt: "요약할 AI를 고르는 화면. ChatGPT로 계속하기와 API 키 입력이 있음" }
+    credit: '화면과 영상에 나오는 태양광 장면의 출처: <a href="https://www.youtube.com/watch?v=rZ7eXJn8xiU">How Solar Panels Work: Photovoltaic Cells Explained</a>, Australian Control Engineering | Smart Utilities, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a>. 장면을 잘라서 썼습니다.'
     links:
       - { label: 소개 보기, url: /marginary/ }
       - { label: 개인정보처리방침, url: /marginary/privacy/ }
@@ -123,6 +133,13 @@
     line: Summarizes YouTube videos beside the player
     body: A Chrome extension that summarizes a YouTube video right beside it, using your own AI account.
     notice: Marginary is not affiliated with or endorsed by YouTube, OpenAI, or Anthropic.
+    movie: { file: marginary-en, text: A 17-second intro. It has sound, alt: "Marginary intro video. A character with big eyes swallows a pile of videos, turns one into an article, clicks a time, answers a question, and puts Markdown files in a notebook" }
+    shots:
+      - { file: marginary-article-en, width: 800, height: 833, text: Read the video as an article, alt: "Article tab. Paragraphs with a scene image and its time, above buttons to copy or download Markdown" }
+      - { file: marginary-timeline-en, width: 800, height: 833, text: Click a time to jump to that scene, alt: "Timeline tab. A one-line note for each time in the video" }
+      - { file: marginary-chat-en, width: 800, height: 833, text: Answers show the times they are based on, alt: "AI chat tab. A question about the video, and an answer with source times" }
+      - { file: marginary-connect-en, width: 800, height: 867, text: Connect your own AI account, alt: "A screen to choose which AI summarizes, with options to continue with ChatGPT or enter an API key" }
+    credit: 'Solar panel footage in the screens and video: <a href="https://www.youtube.com/watch?v=rZ7eXJn8xiU">How Solar Panels Work: Photovoltaic Cells Explained</a>, Australian Control Engineering | Smart Utilities, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a>. Cropped.'
     links:
       - { label: See Marginary, url: /marginary/en/ }
       - { label: Privacy, url: /marginary/privacy/en/ }

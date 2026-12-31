@@ -18,7 +18,7 @@
 
 1. `/<id>/` 아래에 마크다운 파일을 만들고 `layout: app`을 적는다. `<id>`는 `_data/apps.yml`의 `id`와 같아야 한다.
 2. `/<id>/`와 `/<id>/en/`은 소개 페이지가 된다. 나머지 주소는 문서 페이지가 된다.
-3. 스토어 링크는 `stores`에, 앱 화면은 `shots`에 적는다. 화면 파일은 `assets/shots/`에 넣는다.
+3. 스토어 링크는 `stores`에, 앱 화면은 `shots`에, 소개 영상은 `movie`에 적는다. 파일은 `assets/shots/`와 `assets/video/`에 넣는다.
 4. 다른 언어 페이지가 `<주소>en/`이 아니면 `other`에 주소를 적는다. 나머지 필드의 뜻은 `_layouts/app.html` 위쪽 주석에 있다.
 
 Snow Tail과 Marginary의 마크다운은 원본과 같은 `snowtail`, `policy` 레이아웃을 쓴다. 두 레이아웃은 `app`을 부른다.
