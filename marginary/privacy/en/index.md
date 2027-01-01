@@ -23,7 +23,7 @@ Kijige Studio ("we") operates the Chrome extension Marginary (the "Service"). Th
 
 The Service handles information only for these purposes. If a purpose changes, we will ask for your consent again inside the extension.
 
-1. **Video summaries:** creating the Article, Timeline, and Script (including translation).
+1. **Video summaries:** creating the Article, Timeline, and Transcript (including translation).
 2. **AI chat:** answering your questions about the video.
 3. **AI account connection:** sending requests to the AI company with your ChatGPT subscription or API key.
 
@@ -59,8 +59,8 @@ We do not receive any information, so we keep none. You can delete the informati
 
 | Information | How long it is kept and how to delete it |
 |---|---|
-| Summaries, questions, and answers | Until you delete them. You can delete summaries one at a time in `요약 목록` (Summary list) |
-| API key | Until you click `해제` (Disconnect) in the settings |
+| Summaries, questions, and answers | Until you delete them. You can delete summaries one at a time in `Saved summaries` |
+| API key | Until you click `Disconnect` in the settings |
 | ChatGPT login token | Until you disconnect ChatGPT or close the browser |
 | Login identifiers and settings | Until you remove the extension |
 
@@ -83,7 +83,7 @@ With your consent, the Service sends information directly from your browser to t
 | Recipient | OpenAI or Anthropic, whichever you chose |
 | Contact | [OpenAI Privacy Policy](https://openai.com/policies/privacy-policy/), [Anthropic Privacy Policy](https://www.anthropic.com/legal/privacy) |
 | Country | The United States and other countries where each company processes data |
-| When and how | When you summarize, ask a question, or open the Script tab of a video that needs translation. Sent encrypted over HTTPS |
+| When and how | When you summarize, ask a question, or open the Transcript tab of a video that needs translation. Sent encrypted over HTTPS |
 | Information | The video's title, channel name, length, chapters, captions, and scene images; your questions; your API key or ChatGPT login token for authentication; the installation identifier when you log in to ChatGPT |
 | Purpose | Generating summaries, translations, and chat answers; authenticating your account |
 | Retention | Under each AI company's policy |
@@ -102,7 +102,7 @@ The Service communicates with YouTube when it reads video information and previe
 
 You can view, correct, or delete your information, or ask us to stop processing it, at any time.
 
-- **View and delete:** all of the Service's information is in your browser. You can view and delete summaries in `요약 목록` (Summary list).
+- **View and delete:** all of the Service's information is in your browser. You can view and delete summaries in `Saved summaries`.
 - **Stop processing:** disconnect your AI account in the settings, or remove the extension.
 - **Information sent to an AI company:** request access or deletion through that company's process.
 - **Contact:** email the privacy officer in [section 7](#7-privacy-officer). We will reply without delay. A legal representative or an authorized person may also contact us.
