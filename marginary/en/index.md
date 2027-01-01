@@ -39,12 +39,13 @@ When you summarize a video, ask a question, or open the Transcript tab of a vide
 
 For details, see the [Privacy Policy](/marginary/privacy/en/).
 
+## Videos without captions
+
+If a video has no captions, Marginary summarizes it from the text and scenes on screen. Small text may be missed. Videos that only have speech, with nothing to read on screen, need captions.
+
 ## Limitations
 
-Marginary cannot summarize these videos:
-
-- Videos that are currently live
-- Videos that have no captions and explain things only through speech
+Marginary cannot summarize live streams.
 
 ## Contact
 
